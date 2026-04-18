@@ -1,0 +1,75 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo da página */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+/* Container centralizado */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.descricao {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #ccc;
+}
+
+/* Titulo h4 */
+h4{
+    margin-bottom: 20px;
+}
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Cabeçalho */
+thead {
+    background-color: #0077b6;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover nas linhas */
+tbody tr:hover {
+    background-color: #caf0f8;
+    cursor: pointer;
+}
+
+/* Linha destacada */
+.destaque {
+    background-color: #ffd166;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    table {
+        font-size: 14px;
+    }
+}
